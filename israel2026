@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stanford Summer in Israel 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Source Sans Pro', sans-serif; }
+        .stanford-red { background-color: #8C1515; }
+        .stanford-red-text { color: #8C1515; }
+        .israel-blue { background-color: #0038B8; }
+        .israel-blue-text { color: #0038B8; }
+        .hero-gradient {
+            background: linear-gradient(rgba(140, 21, 21, 0.85), rgba(0, 56, 184, 0.85)), 
+                        url('https://images.unsplash.com/photo-1544945582-3b466d874eac?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 stanford-red rounded flex items-center justify-center text-white font-bold text-xl">S</div>
+                <span class="font-bold tracking-tight text-slate-800 hidden sm:inline">Summer in Israel 2025</span>
+            </div>
+            <nav class="flex space-x-6 text-sm font-semibold text-slate-600">
+                <a href="#guide" class="hover:text-red-700 transition">Program Guide</a>
+                <a href="#directory" class="hover:text-red-700 transition">Directory</a>
+                <a href="#apply" class="stanford-red text-white px-4 py-2 rounded-md hover:opacity-90 transition">Apply Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-24 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Find Your Path to Israel</h1>
+            <p class="text-xl md:text-2xl mb-10 opacity-90">Internships, research, and cultural exploration curated specifically for Stanford students.</p>
+            <a href="#guide" class="bg-white israel-blue-text px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-100 transition shadow-xl">Start Your Journey</a>
+        </div>
+    </section>
+
+    <!-- Interactive Decision Guide -->
+    <section id="guide" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4 stanford-red-text">Interactive Journey Guide</h2>
+                <p class="text-slate-600">Not sure which program fits? Follow our decision tree.</p>
+            </div>
+
+            <div id="decision-box" class="bg-slate-100 p-8 rounded-2xl shadow-inner min-h-[300px] flex flex-col justify-center items-center">
+                <div id="question-container" class="text-center">
+                    <h3 id="question-text" class="text-2xl font-semibold mb-8">Is this your first time traveling to Israel on a program?</h3>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <button onclick="handleDecision('yes')" class="bg-white border-2 border-slate-300 px-10 py-3 rounded-xl font-bold hover:border-blue-600 hover:text-blue-600 transition">Yes</button>
+                        <button onclick="handleDecision('no')" class="bg-white border-2 border-slate-300 px-10 py-3 rounded-xl font-bold hover:border-blue-600 hover:text-blue-600 transition">No</button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-6">
+                <button onclick="resetDecision()" class="text-slate-400 text-sm hover:underline">Start over</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Directory -->
+    <section id="directory" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">Full Program Directory</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Birthright -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="h-2 w-20 stanford-red mb-4"></div>
+                    <h3 class="text-xl font-bold mb-2">Hillel at Stanford Birthright</h3>
+                    <p class="text-slate-600 mb-4">The essential 10-day introduction. Free for first-time eligible travelers. Join a cohort of fellow Stanford students.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-bold text-slate-400">MAY/JUNE 2025</span>
+                        <a href="https://forms.gle/sxtFiUpphLx5JJkK6" target="_blank" class="stanford-red-text font-bold hover:underline">Apply →</a>
+                    </div>
+                </div>
+
+                <!-- Onward -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="h-2 w-20 israel-blue mb-4"></div>
+                    <h3 class="text-xl font-bold mb-2">Onward Israel Internship</h3>
+                    <p class="text-slate-600 mb-4">8-week professional experience. Live in Tel Aviv and work at a startup or NGO matching your career goals.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-bold text-slate-400">8 WEEKS</span>
+                        <a href="https://birthrightisraelonward.com/" target="_blank" class="israel-blue-text font-bold hover:underline">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Remote -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="h-2 w-20 bg-amber-500 mb-4"></div>
+                    <h3 class="text-xl font-bold mb-2">Onward Remote Work</h3>
+                    <p class="text-slate-600 mb-4">Work your US-based internship remotely while living in Israel. Includes housing and community events.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-bold text-slate-400">FLEXIBLE</span>
+                        <a href="https://birthrightisraelonward.com/our-programs/remote-work/" target="_blank" class="text-amber-600 font-bold hover:underline">View Portal →</a>
+                    </div>
+                </div>
+
+                <!-- University -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="h-2 w-20 bg-teal-600 mb-4"></div>
+                    <h3 class="text-xl font-bold mb-2">The University Network</h3>
+                    <p class="text-slate-600 mb-4">Academic summer sessions at Reichman, TAU, Technion, or Hebrew U. Credits may be transferable.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-bold text-slate-400">ACADEMIC</span>
+                        <a href="#guide" class="text-teal-600 font-bold hover:underline">Details →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="apply" class="bg-slate-900 text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to make your summer meaningful?</h2>
+            <p class="text-lg text-slate-400 mb-10">Application deadlines for most programs are in early March. Start your application today to secure your spot.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://forms.gle/sxtFiUpphLx5JJkK6" class="stanford-red px-8 py-3 rounded-md font-bold hover:opacity-90">Birthright Application</a>
+                <a href="https://birthrightisraelonward.com/" class="border border-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-slate-900 transition">Onward Application</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 bg-slate-900 border-t border-slate-800 text-center text-slate-500 text-sm">
+        <p>&copy; 2025 Stanford Summer in Israel Resource. Hosted for the Stanford Community.</p>
+    </footer>
+
+    <script>
+        const steps = {
+            start: {
+                text: "Is this your first time traveling to Israel on an organized program?",
+                yes: "birthright",
+                no: "goals"
+            },
+            goals: {
+                text: "What is your main goal for the summer?",
+                options: [
+                    { label: "Professional Internship", next: "onward" },
+                    { label: "Work Remotely", next: "remote" },
+                    { label: "Academic Study", next: "university" }
+                ]
+            },
+            birthright: {
+                result: true,
+                title: "Birthright Israel",
+                desc: "Start with the essential 10-day experience. High energy, cultural immersion, and free for first-timers!",
+                link: "https://forms.gle/sxtFiUpphLx5JJkK6",
+                linkText: "Apply via Stanford Hillel"
+            },
+            onward: {
+                result: true,
+                title: "Onward Internship",
+                desc: "The gold standard for second-timers. 8 weeks living in Tel Aviv or Jerusalem with a custom internship placement.",
+                link: "https://birthrightisraelonward.com/",
+                linkText: "Explore Placements"
+            },
+            remote: {
+                result: true,
+                title: "Remote Work Israel",
+                desc: "Perfect if you already have a remote internship but want to spend your summer in Tel Aviv with a community.",
+                link: "https://birthrightisraelonward.com/our-programs/remote-work/",
+                linkText: "See How It Works"
+            },
+            university: {
+                result: true,
+                title: "University Summer Sessions",
+                desc: "Enroll directly in programs at Technion or TAU. Focus on Cyber Security, Entrepreneurship, or Middle Eastern Studies.",
+                link: "https://overseas.huji.ac.il/academics/summer-programs/",
+                linkText: "View Courses"
+            }
+        };
+
+        let currentStep = 'start';
+
+        function handleDecision(choice) {
+            const step = steps[currentStep];
+            currentStep = step[choice];
+            render();
+        }
+
+        function handleOption(nextStep) {
+            currentStep = nextStep;
+            render();
+        }
+
+        function resetDecision() {
+            currentStep = 'start';
+            render();
+        }
+
+        function render() {
+            const container = document.getElementById('question-container');
+            const data = steps[currentStep];
+
+            if (data.result) {
+                container.innerHTML = `
+                    <div class="animate-fadeIn">
+                        <div class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold mb-4 uppercase tracking-widest">Recommended for you</div>
+                        <h3 class="text-3xl font-bold mb-4">${data.title}</h3>
+                        <p class="text-slate-600 mb-8 max-w-md mx-auto">${data.desc}</p>
+                        <a href="${data.link}" target="_blank" class="inline-block stanford-red text-white px-8 py-3 rounded-lg font-bold shadow-lg hover:translate-y-[-2px] transition transform">${data.linkText}</a>
+                    </div>
+                `;
+            } else if (currentStep === 'goals') {
+                container.innerHTML = `
+                    <h3 class="text-2xl font-semibold mb-8">${data.text}</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        ${data.options.map(opt => `
+                            <button onclick="handleOption('${opt.next}')" class="bg-white border-2 border-slate-300 p-4 rounded-xl font-bold hover:border-blue-600 hover:text-blue-600 transition h-24 flex items-center justify-center">
+                                ${opt.label}
+                            </button>
+                        `).join('')}
+                    </div>
+                `;
+            } else {
+                container.innerHTML = `
+                    <h3 class="text-2xl font-semibold mb-8">${data.text}</h3>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <button onclick="handleDecision('yes')" class="bg-white border-2 border-slate-300 px-10 py-3 rounded-xl font-bold hover:border-blue-600 hover:text-blue-600 transition">Yes</button>
+                        <button onclick="handleDecision('no')" class="bg-white border-2 border-slate-300 px-10 py-3 rounded-xl font-bold hover:border-blue-600 hover:text-blue-600 transition">No</button>
+                    </div>
+                `;
+            }
+        }
+    </script>
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn { animation: fadeIn 0.4s ease-out forwards; }
+    </style>
+</body>
+</html>
